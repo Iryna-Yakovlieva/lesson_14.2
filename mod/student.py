@@ -1,4 +1,4 @@
-from human import Human
+from mod.human import Human
 
 
 class Student(Human):
